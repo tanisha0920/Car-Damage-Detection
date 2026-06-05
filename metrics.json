@@ -1,0 +1,17 @@
+{
+  "total_images": 2300,
+  "train_images": 1840,
+  "validation_images": 460,
+  "num_classes": 6,
+  "validation_accuracy_percent": 76.7,
+  "avg_inference_ms_cpu": 174.4,
+  "per_class_f1": {
+    "Front Breakage": 86.1,
+    "Front Crushed": 77.1,
+    "Front Normal": 89.0,
+    "Rear Breakage": 63.4,
+    "Rear Crushed": 61.7,
+    "Rear Normal": 70.3
+  },
+  "dataset_images_downloaded": 2300
+}
